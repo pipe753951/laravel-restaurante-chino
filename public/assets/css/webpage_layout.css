@@ -1,0 +1,249 @@
+body {
+    --app-bgcolor: #852028;
+    --app-hover-bgcolor: #59151c;
+
+    color: var(--app-bgcolor);
+    margin: 0px;
+
+    font-family: 'Noto Sans', sans-serif;
+}
+
+.line {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin: 1rem;
+    border-bottom: 1px solid var(--app-bgcolor);
+    width: calc(100% - 2rem);
+}
+
+.btn-primary {
+    --bs-btn-color: white;
+    --bs-btn-bg: var(--app-bgcolor);
+    --bs-btn-border-width: var(--app-bgcolor);
+    --bs-btn-border-color: var(--app-bgcolor);
+
+    --bs-btn-hover-border-color: var(--app-bgcolor);
+    --bs-btn-hover-bg: var(--app-hover-bgcolor);
+    --bs-btn-hover-color: white;
+
+    --bs-btn-focus-box-shadow: 0 0 0 0.25rem rgba(219, 53, 69, .5);
+}
+
+.callout{
+    border-radius: 1rem;
+    
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+.callout-info{
+    background-color: #0d6dfc;
+    color: white;
+}
+
+.callout-success{
+    background-color: #1a8754;
+    color: white;
+}
+
+.callout-title{
+    font-weight: bold;
+}
+
+.callout-parragraph{
+    margin-bottom: unset;
+}
+
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    --bs-navbar-brand-color: var(--app-bgcolor);
+    --bs-navbar-brand-hover-color: var(--app-bgcolor);
+    --bs-navbar-active-color: var(--app-bgcolor);
+}
+
+.navbar-brand {
+    color: var(--app-bgcolor);
+}
+
+.main{
+    padding: 1rem;
+}
+
+.main-section{
+    background-image: url("/assets/img/arroz_frito.webp");
+    background-size: cover;
+    background-position: center;
+    color: var(--app-bgcolor);
+
+    border-radius: 1rem;
+    text-align: center;
+
+    margin-bottom: 1rem;
+
+    height: calc(60vmin);
+    min-height: 300px;
+
+    display: grid;
+    align-content: center;
+    justify-content: center;
+}
+
+.main-section-content{
+    background-color: #ffffffd0;
+    padding: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+
+    border-radius: 1rem;
+}
+
+.main-header{
+    margin-top: 0px;
+    margin-bottom: 1rem;
+
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.main-parragraph{
+    margin-top: .5rem;
+    margin-bottom: 0px;
+    font-size: 1.1rem;
+}
+
+.reservation-section{
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1rem;
+
+    background-color: var(--app-bgcolor);
+    color: white;
+
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.section-input:focus{
+    border-color: var(--bs-border-color);
+    box-shadow: 0 0 0 .25rem rgba(255, 255, 255, .25);
+}
+
+.card{
+    width: 18rem;
+}
+
+.card-img-top{
+    height: 190px;
+    width: auto;
+    overflow: hidden;
+}
+
+.card-image{
+    max-width: 100%;
+}
+
+.img-section{
+    display: flex;
+    width: auto;
+    max-width: calc(1140px + 2rem);
+
+    margin: 2rem auto;
+
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.img-section-text{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+
+    width: 640px;
+    padding: 1rem;
+}
+
+.img-section-image{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+
+    max-width: 500px;
+}
+
+.img-section-img{
+    max-width: 100%;
+    border-radius: 1rem;
+}
+
+.footer{
+    background-color: var(--app-bgcolor);
+    color: white;
+    min-height: 400px;
+}
+
+.footer-items{
+    display: flex;
+
+    max-width: 1000px;
+
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-item{
+    padding-left: 1rem;
+    padding-right: 1rem;
+
+    margin-bottom: 1rem;
+
+    width: 100%;
+}
+
+.footer-heading{
+    font-weight: bold;
+}
+
+.footer-link{
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .img-section-image{
+        max-width: 400px;
+    }
+
+    .footer-items{
+        max-width: 500px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 790px) {
+    .img-section{
+        flex-wrap: wrap-reverse;
+    }
+
+    .img-section-text{
+        width: 100%;
+    }
+
+    .img-section-image{
+        width: 100%;
+        max-width: unset;
+    }
+
+    .img-section-img{
+        border-bottom-left-radius: unset;
+        border-bottom-right-radius: unset;
+    }
+}
